@@ -1,4 +1,3 @@
-"""10-гранный кубик: PRNG на замыкании, стенд evaluate, поиск периода."""
 import random
 from functools import reduce
 
